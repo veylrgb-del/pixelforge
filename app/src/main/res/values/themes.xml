@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PixelForge" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pf_yellow</item>
+        <item name="colorOnPrimary">@color/pf_black</item>
+        <item name="colorSecondary">@color/pf_neon_green</item>
+        <item name="android:windowBackground">@color/pf_black</item>
+    </style>
+</resources>
