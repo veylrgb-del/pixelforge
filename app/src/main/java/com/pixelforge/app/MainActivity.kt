@@ -1,5 +1,6 @@
 package com.pixelforge.app
 
+import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -27,6 +28,9 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
         binding.textStatus.text = getString(R.string.status_ready)
+        binding.btnGames.setOnClickListener {
+            startActivity(Intent(this, GameLibraryActivity::class.java))
+        }
     }
 
     override fun onResume() {
